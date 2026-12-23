@@ -1,0 +1,18 @@
+[Unit]
+Description=Tanix TX3 mini front LED status display
+After=network-online.target local-fs.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Adjust this path to wherever you copy status_display/ on the TX3 mini.
+WorkingDirectory=/opt/tx3-status
+Environment=VFD_STATUS_FILE=/run/tx3-status.txt
+ExecStartPre=/opt/tx3-status/vfd_status.sh boot
+ExecStart=/usr/bin/python3 /opt/tx3-status/status_daemon.py --interval 5 --boot-hold 3
+ExecStop=/opt/tx3-status/vfd_status.sh state off
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
