@@ -312,3 +312,5 @@ The safest diagnostic path is:
 6. Only consider modifying `/system` if provider switching is impossible and the newer WebView demonstrably fixes the problem.
 
 At the current stage, **the original WebView has not been replaced**.
+
+For the step-by-step ADB installation, testing, and recovery procedure, see [Installing and Testing a New Android System WebView](../new_webview/README.md).

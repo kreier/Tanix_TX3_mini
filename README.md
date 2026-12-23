@@ -2,10 +2,15 @@
 
 Document a modern Linux on my old TV boxes.
 
-Now it is very well supported, no longer limited to 32bit. But it's not directly to be found on Armbian, its done by the ophub project:
+Now it is very well supported, no longer limited to 32bit. But it's not directly to be found on Armbian, it's done by the ophub project:
 
-[https://github.com/ophub/amlogic-s9xxx-openwrt](https://github.com/ophub/amlogic-s9xxx-openwrt)
-Strange, I got them in 2018, by 2020 it looked like no newer kernels would be released (balbes150 had stopped working) and in 2026 I figure out the newest kernels are running! in 64 bit, and increasing support for the hardware! 
+[https://github.com/ophub/amlogic-s9xxx-armbian](https://github.com/ophub/amlogic-s9xxx-armbian)
+Strange, I got them in 2018, by 2020 it looked like no newer kernels would be released (balbes150 had stopped working) and in 2026 I figure out the newest kernels are running! in 64 bit, and increasing support for the hardware!
+
+## Repository layout
+
+- [with-led/](with-led/README.md) — archived 2019 boot config, DTB files, `tuptime` databases, and 2026 `fastfetch` screenshot for the LED-indicator variant running Armbian Linux.
+- [with-display/](with-display/README.md) — Android 8.1 WebView troubleshooting notes for running JW Library on the display variant.
 
 ```text
     _             _    _              ___  ___
@@ -38,7 +43,7 @@ And the result of `fastfetch` is
 
 ## Android update
 
-The old box was still running on Android 7.1.2 (April 2, 2017) but Tanix actually provided an update in 2022.11.23 to 8.1 (December 2017). It might not have some of the observed challenges, but how to update? AI recommends an USB-A to USB-A cable. Well, it works without:
+The old box was still running on Android 7.1.2 (April 2, 2017) but Tanix actually provided an update in 2022.11.23 to 8.1 (December 2017). It might not have some of the observed challenges, but how to update? AI recommends a USB-A to USB-A cable. Well, it works without:
 
 - Get the latest firmware at [https://www.tanixtvbox.com/firmware-centre/](https://www.tanixtvbox.com/firmware-centre/)
   - [Link to a Google Drive file 1.4 GByte](https://drive.google.com/file/d/1sxcA-HAjXOF5-EyaQEqxpZLGZw043DOU/view)
@@ -53,4 +58,4 @@ Done.
 
 ## Support for Armbian
 
-Don't go to the Armbian page - the Tanix is not listed. The forum is misleading. The images are available from [ophub.org](https://github.com/ophub) at their [respective Github page](https://github.com/ophub/amlogic-s9xxx-armbian) with the [latest releases](https://github.com/ophub/amlogic-s9xxx-armbian/releases). In my case, resolut racoon, the 26.04 LTS edition of Ubuntu and a 6.18.51 kernel.
+Don't go to the Armbian page - the Tanix is not listed. The forum is misleading. The images are available from [ophub](https://github.com/ophub) at their [respective GitHub page](https://github.com/ophub/amlogic-s9xxx-armbian) with the [latest releases](https://github.com/ophub/amlogic-s9xxx-armbian/releases). In my case, resolute raccoon, the 26.04 LTS edition of Ubuntu and a 6.18.51 kernel.
