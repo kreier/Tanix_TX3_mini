@@ -1,5 +1,8 @@
 # Tanix_TX3_mini
 
+![GitHub License](https://img.shields.io/github/license/kreier/Tanix_TX3_mini)
+![GitHub Release](https://img.shields.io/github/v/release/kreier/Tanix_TX3_mini)
+
 Document a modern Linux on my old TV boxes.
 
 Now it is very well supported, no longer limited to 32bit. But it's not directly to be found on Armbian, it's done by the ophub project:
